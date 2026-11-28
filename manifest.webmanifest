@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Sprout \u2013 Plant-powered nutrition",
+  "short_name": "Sprout",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5eb",
+  "theme_color": "#54784c",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
