@@ -1,5 +1,5 @@
-SPROUT 2.0
-Extract all files into one folder. Do not open index.html directly for PWA installation.
-Windows local test: open a terminal in this folder, run py -m http.server 8000 (Python required), then open http://localhost:8000 in Chrome or Edge. Use Install Sprout or the browser install menu.
-Phone: publish the contents of this folder to an HTTPS static website (for example GitHub Pages). Open its HTTPS address in Chrome on Android and choose Install app or Add to Home screen. On iPhone use Safari > Share > Add to Home Screen.
-Visit online first and wait for Offline app files ready. Barcode lookup needs internet; camera support varies. Data is stored locally per browser and origin, not synced. Export JSON from v1.9 and import in 2.0. Keep backups. No server-side database is included.
+SPROUT 2.1 — BLOSSOM UPDATE
+Before upgrading: export a JSON backup in the existing app's Data tab. Keep it private.
+Upload index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png and README.txt to the ROOT of your existing GitHub repository, replacing matching files. Keep the same Pages URL. Commit all files together. Wait for deployment, close all Sprout windows, reopen online. If still old, reload online and reopen again. Do not clear site data or uninstall to force an update.
+Storage key sprout19 and manifest identity retained. Older 5/19 nutrient records migrate to 31; new fields are unknown until supplied. Goals are editable illustrative references. Total sugars reference is optional, not a universal limit. Added sugars and other new barcode fields depend on database availability. No cloud sync.
+Tests: JavaScript syntax and Node logic tests for schema, migration, round trip and null scaling passed. Browser navigation blocked by test environment; actual UI, camera, live lookup, offline and installed update behavior remain unverified. Back up first and test on device.
