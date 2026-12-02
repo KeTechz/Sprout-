@@ -1,5 +1,5 @@
-SPROUT 2.1 — BLOSSOM UPDATE
-Before upgrading: export a JSON backup in the existing app's Data tab. Keep it private.
-Upload index.html, sw.js, manifest.webmanifest, icon-192.png, icon-512.png and README.txt to the ROOT of your existing GitHub repository, replacing matching files. Keep the same Pages URL. Commit all files together. Wait for deployment, close all Sprout windows, reopen online. If still old, reload online and reopen again. Do not clear site data or uninstall to force an update.
-Storage key sprout19 and manifest identity retained. Older 5/19 nutrient records migrate to 31; new fields are unknown until supplied. Goals are editable illustrative references. Total sugars reference is optional, not a universal limit. Added sugars and other new barcode fields depend on database availability. No cloud sync.
-Tests: JavaScript syntax and Node logic tests for schema, migration, round trip and null scaling passed. Browser navigation blocked by test environment; actual UI, camera, live lookup, offline and installed update behavior remain unverified. Back up first and test on device.
+Sprout 2.2 — Flow Update
+Export your personal JSON backup before updating. Keep it private; never upload it to a public repository.
+Replace the six app files at the existing GitHub Pages repository root. Keep the same site URL and browser profile. Existing localStorage key sprout19 and version 3 are retained. Reopen the app after deployment; reload if needed. Do not clear site data.
+Changes: diary portion slider and unit selector, hydration display preferences, confirmed barcode weight/serving preview, source labels, grocery date helper fix, backup size/shape checks and CSP. Food weights elsewhere and CSV remain metric; energy remains kcal. Encrypted backups and app lock are not included. Browser/device and live API testing still required.
+Open Food Facts database: https://world.openfoodfacts.org/ (ODbL; see https://world.openfoodfacts.org/terms-of-use). Built-in foods are illustrative estimates.
